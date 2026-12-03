@@ -1,0 +1,4 @@
+--flash=zz
+write
+x
+0

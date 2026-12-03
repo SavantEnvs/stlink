@@ -1,0 +1,6 @@
+ KB
+bootrom_base 0ff0000
+bootrom_size 0'  7 KB
+bootrom_base 2x1fv000
+bootrom_size 8 6 KB
+optionb0x1e

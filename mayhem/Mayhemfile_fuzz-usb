@@ -1,0 +1,10 @@
+project: savantenvs/stlink
+target: fuzz-usb
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-usb/testsuite
+
+cmds:
+  - cmd: /mayhem/build/mayhem-bin/fuzz_usb
+    libfuzzer: true

@@ -1,0 +1,10 @@
+project: savantenvs/stlink
+target: fuzz-chipfile
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-chipfile/testsuite
+
+cmds:
+  - cmd: /mayhem/build/mayhem-bin/fuzz_chipfile
+    libfuzzer: true

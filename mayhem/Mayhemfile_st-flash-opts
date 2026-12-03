@@ -1,0 +1,11 @@
+project: savantenvs/stlink
+target: st-flash-opts
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/st-flash-opts/testsuite
+
+cmds:
+  - cmd: /mayhem/build/mayhem-bin/st_flash_opts @@
+    afl: true
+    timeout: 5

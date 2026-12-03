@@ -1,0 +1,5 @@
+# Cpe C0
+flash_size_reg     /
+flash_size_reg    fC0
+flash_size_reg     /
+flash_size_reg  l§_id 02

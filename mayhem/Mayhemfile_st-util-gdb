@@ -1,0 +1,11 @@
+project: savantenvs/stlink
+target: st-util-gdb
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/st-util-gdb/testsuite
+
+cmds:
+  - cmd: /mayhem/build/mayhem-bin/st_util_gdb @@
+    afl: true
+    timeout: 5

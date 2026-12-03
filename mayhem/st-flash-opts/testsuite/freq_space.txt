@@ -1,0 +1,9 @@
+--freq
+100k
+--flash=0x20000
+--remote
+localhost:4500
+read
+a.bin
+0
+16

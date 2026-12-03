@@ -1,0 +1,1 @@
+$qXfer:memory-map:read::10,20#7d+$qXfer:features:read:target.xml:100,40#10+$qXfer:features:write:target.xml:0,1#0b+$qXfer:bogus:read::0,10#67+$qSupported#37+$qfThreadInfo#bb+$qsThreadInfo#c8+$vCont?#49+$vMustReplyEmpty#3a+$T1#85+$D#44+

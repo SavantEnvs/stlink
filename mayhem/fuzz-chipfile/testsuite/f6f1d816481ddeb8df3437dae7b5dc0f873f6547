@@ -1,0 +1,10 @@
+# 11    KB
+option_base 0ffxﬂﬂ B
+flags no01
+bootrom_size 0x1800  
+        // 6 KB
+option_base 0ffxﬂﬂ B
+flags no01
+bootrom_size 0x1800  
+         KB
+option_base 0x1 0x1O

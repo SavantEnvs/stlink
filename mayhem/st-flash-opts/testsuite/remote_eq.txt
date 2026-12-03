@@ -1,0 +1,5 @@
+--remote=127.0.0.1:4500
+--area=main
+write
+fw.bin
+0x08000000

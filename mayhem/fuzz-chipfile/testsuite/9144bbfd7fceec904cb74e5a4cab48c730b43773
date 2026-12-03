@@ -1,0 +1,7 @@
+#qG0
+ó1x
+flash_type C0
+flash_size_reg 01ff  `
+flash_type C0
+flash_size_reg 0xKB
+srz0

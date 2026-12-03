@@ -1,0 +1,1 @@
+$qSupported:multiprocess+;swbreak+;hwbreak+#65+$qXfer:features:read:target.xml:0,fff#7d+$qXfer:memory-map:read::0,fff#1c+$?#3f+$g#67+$p f#f6+$m 8000000,40#75+$m20000000,10#7c+$qAttached#8f+$qC#b4+$Hg0#df+$qOffsets#4b+$D#44+

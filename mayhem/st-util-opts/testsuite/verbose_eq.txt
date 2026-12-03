@@ -1,0 +1,8 @@
+--verbose=99
+--multi
+--no-reset
+--listen_port
+1
+--serial
+ABC
+--remote=h:1

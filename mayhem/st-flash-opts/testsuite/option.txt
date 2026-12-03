@@ -1,0 +1,5 @@
+--serial
+ABCEFF544851717867216044
+--area=option
+write
+0x1FFF7800

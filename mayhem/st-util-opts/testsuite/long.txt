@@ -1,0 +1,7 @@
+--listen_port=1234
+--connect-under-reset
+--freq=1M
+--serial
+066DFF
+--remote
+host:4500
