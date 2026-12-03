@@ -1,0 +1,5 @@
+--area=bogus
+read
+x
+0
+1

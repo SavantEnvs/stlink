@@ -1,0 +1,4 @@
+--freq=4M
+--format=ihex
+write
+fw.hex

@@ -1,0 +1,13 @@
+# Chip-Ie /
+bootrom_base Ìx /B
+bootrom_base Ì,ÔTf /
+bootrom_base Ìx2f / 6 roomK /6 KB
+bootrom_base KB
+b KB
+bootrom_base ÌB
+b /6 KB
+bootrom_base KB
+b KB
+bootrom_base ÌB
+bo/ 0 KB
+bootrom_base Ìx1fffs 

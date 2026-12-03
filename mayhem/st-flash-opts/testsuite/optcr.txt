@@ -1,0 +1,4 @@
+--area
+optcr
+write
+0x0FFFAAED

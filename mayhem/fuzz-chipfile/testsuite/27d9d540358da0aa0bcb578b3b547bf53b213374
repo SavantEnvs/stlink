@@ -1,0 +1,6 @@
+#75a0
+flash_pagesize  5?
+e
+flash_pagesize 0size_reg 0aO0
+flash_pagesize 0$0xx
+e

@@ -1,0 +1,7 @@
+#!Cjle   KB
+bootrom_base 0x0ff00ÿÿÿ00
+bootrom_size 5   /  KB
+bootrom_base 0x1fff0000
+bootrom_size 1    KB
+bootrom_base 2x1ffff0000
+bootrom_size 0   2/ 6
