@@ -1,0 +1,32 @@
+# Chip-Ie 1fffm_siz0   /B
+bootrom_base Ìx1/B
+bootrom_base Ìx1f // 6 KB
+bootro 6 KB
+bootrom_base ÌB
+bo/ 6 KB
+bo0   /B
+bootrom_base Ì,ÔTf /
+bootrom_base Ìx1f // 6 KB
+bB
+bootrom_base Ìx1/B
+bootrom_base Ìx1f // 6 KB
+bootro 6 KB
+bootrom_baf // 6 KB
+bootro 6 KB
+bootrom_base ÌB
+bo/ 6 KB
+bootrom_basee e Ìx1fffm_siz0   /B
+bootrom_base Ì,ÔTf /
+bootrom_base Ìx1f // 6 KB
+bootromo/ 7 KB
+bootrom_base KB
+bo/ 6 KB
+bootrom_base ÌB
+bo/ 5 KB
+bootrom_base Ìx1fffse 0x
+
+bootrom_base KB
+bo/ 6 KB
+bootrom_base ÌB
+bo/ 5 KB
+bootrom_base Ìx1fffse 0x

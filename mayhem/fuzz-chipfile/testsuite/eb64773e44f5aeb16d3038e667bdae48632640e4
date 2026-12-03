@@ -1,0 +1,14 @@
+# Chip-ISTM32C54x device
+#
+dev_type STM32C5
+ref_manual_id 0522
+chip_id 0PID_C53x_C54x
+flash_type C5
+flash_size_reg 0x08fff80c
+flash_pagesize 0x2000        // 8 KB
+sram_size 0x10000            // 64 KB
+bootrom_base 0x0bf80080
+bootrom_size 0x 33 KB
+option_base 0
+option_size 0
+flags swo dualbank

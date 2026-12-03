@@ -1,0 +1,2 @@
+--area=option_boot_add
+read

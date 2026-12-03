@@ -1,0 +1,10 @@
+project: savantenvs/stlink
+target: fuzz-remote-serve
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-remote-serve/testsuite
+
+cmds:
+  - cmd: /mayhem/build/mayhem-bin/fuzz_remote_serve
+    libfuzzer: true

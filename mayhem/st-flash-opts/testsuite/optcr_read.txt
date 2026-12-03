@@ -1,0 +1,2 @@
+--area=optcr
+read

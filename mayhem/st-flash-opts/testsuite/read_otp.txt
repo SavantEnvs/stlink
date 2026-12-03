@@ -1,0 +1,4 @@
+--area
+otp
+read
+otp.bin

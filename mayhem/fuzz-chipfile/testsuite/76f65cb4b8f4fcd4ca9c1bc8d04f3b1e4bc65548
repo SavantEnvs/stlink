@@ -1,0 +1,6 @@
+sram_size  e
+0
+
+sram_size  p0
+
+sram_size @

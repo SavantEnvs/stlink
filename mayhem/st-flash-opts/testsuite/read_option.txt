@@ -1,0 +1,4 @@
+--area=option
+read
+ob.bin
+4

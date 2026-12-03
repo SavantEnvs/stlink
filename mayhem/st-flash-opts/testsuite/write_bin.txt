@@ -1,0 +1,7 @@
+--serial=0670FF
+--format
+binary
+--mass-erase
+write
+fw.bin
+0x08000000

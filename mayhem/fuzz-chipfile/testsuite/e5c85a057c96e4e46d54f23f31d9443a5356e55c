@@ -1,0 +1,4 @@
+#ip 
+bootrom_size a
+bootrom_size e0
+bootrom_size e
